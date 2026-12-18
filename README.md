@@ -28,10 +28,7 @@
   <img src="https://ghchart.rshah.org/ffa500/chirag20062025-source" alt="Contribution Chart" />
 </p>
 
-## 🏆 GitHub Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=chirag20062025-source&theme=radical&no-frame=false&no-bg=false&margin-w=4&column=7" alt="GitHub Trophies" />
-</p>
+
 
 ---
 <p align="center">
