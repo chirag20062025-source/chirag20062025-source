@@ -13,17 +13,19 @@
 
 # 📊 GitHub Stats:
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chirag20062025-source&custom_title=Chirag%20S%27%20GitHub%20Stats&title_color=ffa500&text_color=ffffff&bg_color=000000&border_color=ffffff&ring_color=ffa500&hide_border=false&include_all_commits=true" alt="Chirag's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=chirag20062025-source&custom_title=Chirag%20S%27%20GitHub%20Stats&title_color=ffa500&text_color=ffffff&bg_color=000000&border_color=ffffff&ring_color=ffa500&hide_border=false" alt="Chirag's GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chirag20062025-source&layout=compact&langs_count=8&title_color=ffa500&text_color=ffffff&bg_color=000000&border_color=ffffff&hide_border=false" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=chirag20062025-source&background=000000&border=FFFFFF&stroke=FFFFFF33&ring=FFA500&fire=FFA500&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFA500&sideLabels=FFFFFF&dates=AAAAAA&hide_border=false" alt="GitHub Streak" />
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com/?user=chirag20062025-source&background=000000&border=FFFFFF&stroke=555555&ring=FFA500&fire=FFA500&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFA500&sideLabels=FFFFFF&dates=AAAAAA&hide_border=false" alt="GitHub Streak" />
+  </a>
 </p>
 
 ## 📈 Contribution Activity:
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chirag20062025-source&bg_color=000000&color=ffa500&line=ffa500&point=ffffff&area=true&area_color=ffa500&hide_border=true&custom_title=Contribution%20Graph&title_color=ffa500" alt="Contribution Graph" />
+  <img src="https://ghchart.rshah.org/ffa500/chirag20062025-source" alt="Contribution Chart" />
 </p>
 
 ## 🏆 GitHub Trophies
